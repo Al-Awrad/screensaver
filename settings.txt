@@ -1,0 +1,4 @@
+# Screensaver settings for the Living room TV. Pushed to /sdcard/Android/data/com.cleantv.asciisaver/files/settings.txt
+# All 37 effects except crumble (removed 30 Oct 2026 at the owner's request).
+# Order: random, but every effect plays once per round before a new random round starts.
+effects=beams,binarypath,blackhole,bouncyballs,bubbles,burn,colorshift,decrypt,errorcorrect,expand,fireworks,highlight,laseretch,matrix,middleout,orbittingvolley,overflow,pour,print,rain,randomsequence,rings,scattered,slice,slide,smoke,spotlights,spray,swarm,sweep,synthgrid,thunderstorm,unstable,vhstape,waves,wipe
