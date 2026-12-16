@@ -8,7 +8,9 @@ Two Windows screensavers featuring **الله ﷻ** and **محمد ﷺ**. Noor p
 
 | Noor · Peacock Gold | Noor · Amethyst |
 |:---:|:---:|
-| [![Gold calligraphy framed by arches on deep teal](docs/screenshots/noor-arcades.png)](docs/screenshots/noor-arcades.png) | [![Lavender calligraphy with geometric mosaics and orbiting lights](docs/screenshots/noor-mosaic.png)](docs/screenshots/noor-mosaic.png) |
+| [![Gold calligraphy between arches and forked lightning](docs/screenshots/noor-arcades.png)](docs/screenshots/noor-arcades.png) | [![Lavender calligraphy with geometric mosaics and orbiting lights](docs/screenshots/noor-mosaic.png)](docs/screenshots/noor-mosaic.png) |
+| **Noor · Midnight Ice** | **Noor · Emerald Silk** |
+| [![Silver crescents and reflected light on bubbles](docs/screenshots/noor-moon.png)](docs/screenshots/noor-moon.png) | [![Hanging lanterns and fireworks on emerald green](docs/screenshots/noor-lanterns.png)](docs/screenshots/noor-lanterns.png) |
 | **AsciiSaver · Rose** | **AsciiSaver · Spotlights** |
 | [![Rose block lettering on black](docs/screenshots/ascii-rose.png)](docs/screenshots/ascii-rose.png) | [![Turquoise and gold block lettering during the spotlight effect](docs/screenshots/ascii-spotlights.png)](docs/screenshots/ascii-spotlights.png) |
 
@@ -20,6 +22,8 @@ Select a screenshot to see the full 1600 × 900 frame.
 | Motion | 37 effects, 8 palettes and 6 backgrounds | 36 effects enabled by default |
 | Displays | Independent scenes on each monitor, including portrait and ultrawide | Primary monitor, other monitors black |
 | Customization | Fonts, colors, backgrounds and effects shuffle automatically | Edit the art and effect list locally |
+
+Noor draws its scenes locally. It reuses the background and limits rendering resolution on large displays. On battery power, on systems with up to 4 GB of RAM, or with two or fewer logical processors, it uses a smaller pixel budget. The animation slows automatically if frames take longer to draw.
 
 ## Installation
 
