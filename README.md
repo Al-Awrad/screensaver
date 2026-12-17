@@ -1,10 +1,23 @@
 # Al-Awrad Screensavers
 
-Two Windows screensavers featuring **الله ﷻ** and **محمد ﷺ**. Noor pairs Arabic calligraphy with geometric ornament and moving light. AsciiSaver builds the same inscriptions from animated block characters.
+Two screensavers for Windows and Android TV featuring **الله ﷻ** and **محمد ﷺ**. Noor pairs Arabic calligraphy with geometric ornament and moving light. AsciiSaver builds the same inscriptions from animated block characters.
 
-**[Download the Windows installer ZIP](https://github.com/Al-Awrad/screensaver/releases/latest/download/Al-Awrad-Screensavers-Windows.zip)** · [Release notes and checksums](https://github.com/Al-Awrad/screensaver/releases/latest) · [Installation](#installation)
+**[Download the Windows installer ZIP](https://github.com/Al-Awrad/screensaver/releases/latest/download/Al-Awrad-Screensavers-Windows.zip)** · [Release notes and checksums](https://github.com/Al-Awrad/screensaver/releases/latest) · [Installation](#windows-installation)
 
-## Gallery
+## Android TV screensavers
+
+Choose one APK for Android TV 8.0 or later.
+
+| Android TV edition | Download |
+|---|---|
+| Noor · Arabic calligraphy with drifting lights and simplified transitions | [Noor 1.0 APK](https://raw.githubusercontent.com/Al-Awrad/screensaver/main/android-tv/Noor.apk) |
+| AsciiSaver · Animated block lettering | [AsciiSaver 1.0 APK](https://raw.githubusercontent.com/Al-Awrad/screensaver/main/android-tv/AsciiSaver.apk) |
+
+Install the APK on your TV, then select it in the TV’s screen saver settings. Some TCL models also require automatic startup permission for the selected screensaver.
+
+[Android TV files](android-tv/) · [SHA-256 checksums](android-tv/SHA256SUMS)
+
+## Windows gallery
 
 | Noor · Peacock Gold | Noor · Amethyst |
 |:---:|:---:|
@@ -27,7 +40,7 @@ Noor renders at native resolution through 4K and 5120 × 1440 on systems with mo
 
 Playback follows the Windows desktop refresh cycle, targeting about 60 frames per second. On battery power, with two or fewer logical processors, or with up to 4 GB of RAM, Noor targets about 30 frames per second. On low-memory systems it also limits the rendering surface to 2.3 million pixels. Actual speed depends on the hardware and display refresh rate.
 
-## Installation
+## Windows installation
 
 For Windows 10 and 11. Both screensavers are included in one download.
 
@@ -56,7 +69,7 @@ Open `%LOCALAPPDATA%\AsciiSaver` in File Explorer. Edit `screensaver.txt` to cha
 
 Run **uninstall.cmd** from the extracted folder. If you installed as administrator, run the uninstaller as administrator too. It removes both savers and preserves your ASCII art and settings.
 
-## Verify the download
+## Verify the Windows download
 
 In PowerShell, run this command in the download folder and compare its output with the SHA-256 value on the [release page](https://github.com/Al-Awrad/screensaver/releases/latest).
 
@@ -64,7 +77,7 @@ In PowerShell, run this command in the download folder and compare its output wi
 Get-FileHash .\Al-Awrad-Screensavers-Windows.zip -Algorithm SHA256
 ```
 
-## Build Noor from source
+## Build Noor for Windows from source
 
 The release includes compiled screensavers. To rebuild [Noor.cs](Noor.cs) on 64-bit Windows, run this in Command Prompt from the repository root.
 
