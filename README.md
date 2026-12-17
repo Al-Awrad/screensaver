@@ -23,7 +23,9 @@ Select a screenshot to see the full 1600 × 900 frame.
 | Displays | Independent scenes on each monitor, including portrait and ultrawide | Primary monitor, other monitors black |
 | Customization | Fonts, colors, backgrounds and effects shuffle automatically | Edit the art and effect list locally |
 
-Noor draws its scenes locally. It reuses the background and limits rendering resolution on large displays. On battery power, on systems with up to 4 GB of RAM, or with two or fewer logical processors, it uses a smaller pixel budget. The animation slows automatically if frames take longer to draw.
+Noor renders at native resolution through 4K and 5120 × 1440 on systems with more than 4 GB of RAM. It prepares the next scene in the background and blends the two backgrounds before presenting each frame. On ultrawide screens, only the animated center needs redrawing between transitions.
+
+Playback follows the Windows desktop refresh cycle, targeting about 60 frames per second. On battery power, with two or fewer logical processors, or with up to 4 GB of RAM, Noor targets about 30 frames per second. On low-memory systems it also limits the rendering surface to 2.3 million pixels. Actual speed depends on the hardware and display refresh rate.
 
 ## Installation
 
